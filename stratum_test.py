@@ -7,7 +7,7 @@ to help you find the fastest pool from your location. Measures both network
 latency (ping) and actual stratum protocol handshake times.
 
 Features:
-  • Tests 20 popular solo mining pools worldwide
+  • Tests 22 solo mining pools worldwide
   • Concurrent testing for fast results (~10 seconds)
   • Multiple runs for accuracy (--runs 1-3)
   • TLS connection testing (-t/--tls flag) for secure stratum connections
@@ -90,6 +90,8 @@ PREDEFINED_SERVERS = [
     
     ("blitzpool.yourdevice.ch", 3333, 0, "Blitzpool", "CH"),  # Switzerland
     ("pool.sunnydecree.de", 3333, 0, "Sunnydecree Pool", "DE"),  # Germany
+    ("mininghashpool.com", 4661, 0, "MiningHashPool", "DE"),
+    ("mergedsolo.vargamesh.com", 3950, 0, "VargaMesh SOLO", "DE"),
     ("pool.nerdminer.de", 3333, 0, "Nerdminer.de", "DE"),  # Germany
     ("pool.noderunners.network", 1337, 1336, "Noderunners", "DE"),  # Germany
     ("pool.satoshiradio.nl", 3333, 0, "Satoshi Radio", "NL"),  # Netherlands

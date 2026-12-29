@@ -174,7 +174,7 @@ python stratum_test.py --runs 3 --json > results.json
 
 ## Preconfigured Mining Pools
 
-The script includes 20 popular Bitcoin solo mining pools.  This list is not exhaustive, and the author intends no slight to any missing pools!  Feel free to submit a pull request or comment on other solo mining pools which should be considered for inclusion.
+The script includes 22 Bitcoin solo mining pools.  This list is not exhaustive, and the author intends no slight to any missing pools!  Feel free to submit a pull request or comment on other solo mining pools which should be considered for inclusion.
 
 ### Global/Anycast
 - **AtlasPool.io** - `solo.atlaspool.io:3333` (TLS: 4333) - Global edge network
@@ -190,6 +190,8 @@ The script includes 20 popular Bitcoin solo mining pools.  This list is not exha
 - **DE SoloHash** - `solo-de.solohash.co.uk:3333`
 - **SoloMining.de** - `pool.solomining.de:3333` (TLS: 4333)
 - **Sunnydecree Pool** - `pool.sunnydecree.de:3333`
+- **MiningHashPool** - `mininghashpool.com:4661`
+- **VargaMesh SOLO** - `mergedsolo.vargamesh.com:3950` (BTC + VMESH AuxPoW)
 - **Nerdminer.de** - `pool.nerdminer.de:3333`
 - **Noderunners** - `pool.noderunners.network:1337` (TLS: 1336)
 - **Braiins Solo** - `solo.stratum.braiins.com:3333`
